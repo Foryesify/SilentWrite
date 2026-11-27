@@ -45,8 +45,6 @@ defineEmits(['close'])
   position: fixed;
   inset: 0;
   z-index: 900;
-  background: color-mix(in srgb, var(--bg) 35%, transparent);
-  backdrop-filter: blur(12px);
 }
 
 .metadata-panel {
@@ -162,12 +160,3 @@ defineEmits(['close'])
   }
 }
 </style>
-
-<!--
-Back Button
-A Document Icon (always be a universe well-looked document icon, file type doesn't matter)
-File Name (如果太长则尾部省略)
-File Path (如果太长则尾部省略)
-File Encryption (a button showing true or false, later i'll add some functions)
-an blurring overlay that covers whole page (you can consider adding an Overlay.vue file to 实现复用)
--->
